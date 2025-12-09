@@ -12,4 +12,12 @@
     <loc>https://your-website-url.example.com/index.html</loc>
     <lastmod>2025-11-04T23:49:31.803Z</lastmod>
   </url>
+  <url>
+    <loc>https://your-website-url.example.com/posts/The_2009_Heisman_Race_Confirmed_Robbery_Is_Legal/index.html</loc>
+    <lastmod>2025-12-09T19:13:51.155Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/posts/The_2009_Heisman_Race_Confirmed_Robbery_Is_Legal/index2.html</loc>
+    <lastmod>2025-12-09T19:23:39.484Z</lastmod>
+  </url>
 </urlset>
